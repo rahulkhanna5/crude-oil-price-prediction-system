@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:24:07Z",
+ "generated_at": "2026-12-23T02:40:06Z",
  "sources": [
   "Yahoo Finance"
  ],
@@ -8,14 +8,10 @@
    "name": "WTI Crude",
    "ticker": "CL=F",
    "description": "US benchmark, Cushing, Oklahoma",
-   "last_date": "2026-12-21",
-   "last_price": 81.48,
-   "prev_price": 81.25,
+   "last_date": "2026-12-22",
+   "last_price": 83.97,
+   "prev_price": 81.94,
    "history": [
-    {
-     "date": "2025-12-23",
-     "price": 58.38
-    },
     {
      "date": "2025-12-24",
      "price": 58.35
@@ -1010,138 +1006,137 @@
     },
     {
      "date": "2026-12-21",
-     "price": 81.48
+     "price": 81.94
+    },
+    {
+     "date": "2026-12-22",
+     "price": 83.97
     }
    ],
    "forecast": [
     {
      "horizon": 1,
-     "date": "2026-12-22",
-     "price": 81.48,
-     "low": 78.19,
-     "high": 84.58,
+     "date": "2026-12-23",
+     "price": 83.97,
+     "low": 80.58,
+     "high": 87.09,
      "change_pct": 0.0
     },
     {
      "horizon": 2,
-     "date": "2026-12-23",
-     "price": 81.48,
-     "low": 76.58,
-     "high": 86.25,
+     "date": "2026-12-24",
+     "price": 83.97,
+     "low": 78.92,
+     "high": 88.85,
      "change_pct": 0.0
     },
     {
      "horizon": 3,
-     "date": "2026-12-24",
-     "price": 81.48,
-     "low": 75.63,
-     "high": 87.63,
+     "date": "2026-12-25",
+     "price": 83.97,
+     "low": 77.94,
+     "high": 90.31,
      "change_pct": 0.0
     },
     {
      "horizon": 4,
-     "date": "2026-12-25",
-     "price": 81.48,
-     "low": 73.73,
-     "high": 88.78,
+     "date": "2026-12-28",
+     "price": 83.97,
+     "low": 75.99,
+     "high": 91.02,
      "change_pct": 0.0
     },
     {
      "horizon": 5,
-     "date": "2026-12-28",
-     "price": 81.48,
-     "low": 73.31,
-     "high": 89.46,
+     "date": "2026-12-29",
+     "price": 83.97,
+     "low": 75.55,
+     "high": 92.19,
      "change_pct": 0.0
     },
     {
      "horizon": 6,
-     "date": "2026-12-29",
-     "price": 81.48,
-     "low": 72.56,
-     "high": 90.89,
+     "date": "2026-12-30",
+     "price": 83.97,
+     "low": 74.77,
+     "high": 93.64,
      "change_pct": 0.0
     },
     {
      "horizon": 7,
-     "date": "2026-12-30",
-     "price": 81.48,
-     "low": 72.01,
-     "high": 91.42,
+     "date": "2026-12-31",
+     "price": 83.97,
+     "low": 74.21,
+     "high": 94.21,
      "change_pct": 0.0
     }
    ],
    "metrics": {
     "1": {
-     "model_mae": 2.401,
-     "naive_mae": 2.401,
+     "model_mae": 2.352,
+     "naive_mae": 2.352,
      "direction_accuracy": 46.7,
      "always_up_accuracy": 53.3,
      "test_days": 182,
-     "test_start": "2026-04-01",
+     "test_start": "2026-04-02",
      "trust": 0.0
     },
     "2": {
-     "model_mae": 3.612,
-     "naive_mae": 3.612,
-     "direction_accuracy": 47.5,
-     "always_up_accuracy": 52.5,
+     "model_mae": 3.561,
+     "naive_mae": 3.561,
+     "direction_accuracy": 47.0,
+     "always_up_accuracy": 53.0,
+     "test_days": 181,
+     "test_start": "2026-04-02",
+     "trust": 0.0
+    },
+    "3": {
+     "model_mae": 4.533,
+     "naive_mae": 4.533,
+     "direction_accuracy": 49.7,
+     "always_up_accuracy": 50.3,
      "test_days": 181,
      "test_start": "2026-04-01",
      "trust": 0.0
     },
-    "3": {
-     "model_mae": 4.578,
-     "naive_mae": 4.578,
-     "direction_accuracy": 49.7,
-     "always_up_accuracy": 50.3,
+    "4": {
+     "model_mae": 5.189,
+     "naive_mae": 5.189,
+     "direction_accuracy": 54.1,
+     "always_up_accuracy": 45.9,
      "test_days": 181,
      "test_start": "2026-03-31",
      "trust": 0.0
     },
-    "4": {
-     "model_mae": 5.208,
-     "naive_mae": 5.208,
-     "direction_accuracy": 54.1,
-     "always_up_accuracy": 45.9,
+    "5": {
+     "model_mae": 5.741,
+     "naive_mae": 5.741,
+     "direction_accuracy": 55.8,
+     "always_up_accuracy": 44.2,
      "test_days": 181,
      "test_start": "2026-03-30",
      "trust": 0.0
     },
-    "5": {
-     "model_mae": 5.766,
-     "naive_mae": 5.766,
-     "direction_accuracy": 55.8,
-     "always_up_accuracy": 44.2,
+    "6": {
+     "model_mae": 6.416,
+     "naive_mae": 6.416,
+     "direction_accuracy": 56.9,
+     "always_up_accuracy": 43.1,
      "test_days": 181,
      "test_start": "2026-03-27",
      "trust": 0.0
     },
-    "6": {
-     "model_mae": 6.477,
-     "naive_mae": 6.477,
-     "direction_accuracy": 56.9,
-     "always_up_accuracy": 43.1,
+    "7": {
+     "model_mae": 6.802,
+     "naive_mae": 6.802,
+     "direction_accuracy": 57.5,
+     "always_up_accuracy": 42.5,
      "test_days": 181,
      "test_start": "2026-03-26",
-     "trust": 0.0
-    },
-    "7": {
-     "model_mae": 6.889,
-     "naive_mae": 6.889,
-     "direction_accuracy": 58.0,
-     "always_up_accuracy": 42.0,
-     "test_days": 181,
-     "test_start": "2026-03-25",
      "trust": 0.0
     }
    },
    "backtest": [
-    {
-     "date": "2026-07-02",
-     "actual": 68.69,
-     "predicted": 68.58
-    },
     {
      "date": "2026-07-03",
      "actual": 68.55,
@@ -1734,8 +1729,13 @@
     },
     {
      "date": "2026-12-21",
-     "actual": 81.48,
+     "actual": 81.94,
      "predicted": 81.25
+    },
+    {
+     "date": "2026-12-22",
+     "actual": 83.97,
+     "predicted": 81.94
     }
    ],
    "features_used": [
@@ -1768,14 +1768,10 @@
    "name": "Brent Crude",
    "ticker": "BZ=F",
    "description": "Global benchmark, North Sea",
-   "last_date": "2026-12-21",
-   "last_price": 88.45,
-   "prev_price": 90.02,
+   "last_date": "2026-12-22",
+   "last_price": 90.77,
+   "prev_price": 90.61,
    "history": [
-    {
-     "date": "2025-12-23",
-     "price": 62.38
-    },
     {
      "date": "2025-12-24",
      "price": 62.24
@@ -2770,138 +2766,137 @@
     },
     {
      "date": "2026-12-21",
-     "price": 88.45
+     "price": 90.61
+    },
+    {
+     "date": "2026-12-22",
+     "price": 90.77
     }
    ],
    "forecast": [
     {
      "horizon": 1,
-     "date": "2026-12-22",
-     "price": 88.45,
-     "low": 84.65,
-     "high": 91.86,
+     "date": "2026-12-23",
+     "price": 90.77,
+     "low": 86.87,
+     "high": 94.23,
      "change_pct": 0.0
     },
     {
      "horizon": 2,
-     "date": "2026-12-23",
-     "price": 88.45,
-     "low": 83.01,
-     "high": 93.69,
+     "date": "2026-12-24",
+     "price": 90.77,
+     "low": 85.18,
+     "high": 96.1,
      "change_pct": 0.0
     },
     {
      "horizon": 3,
-     "date": "2026-12-24",
-     "price": 88.45,
-     "low": 81.66,
-     "high": 94.49,
+     "date": "2026-12-25",
+     "price": 90.77,
+     "low": 83.8,
+     "high": 96.97,
      "change_pct": 0.0
     },
     {
      "horizon": 4,
-     "date": "2026-12-25",
-     "price": 88.45,
-     "low": 80.44,
-     "high": 95.46,
+     "date": "2026-12-28",
+     "price": 90.77,
+     "low": 82.55,
+     "high": 98.25,
      "change_pct": 0.0
     },
     {
      "horizon": 5,
-     "date": "2026-12-28",
-     "price": 88.45,
-     "low": 78.9,
-     "high": 96.29,
+     "date": "2026-12-29",
+     "price": 90.77,
+     "low": 80.97,
+     "high": 98.83,
      "change_pct": 0.0
     },
     {
      "horizon": 6,
-     "date": "2026-12-29",
-     "price": 88.45,
-     "low": 78.07,
-     "high": 97.86,
+     "date": "2026-12-30",
+     "price": 90.77,
+     "low": 80.12,
+     "high": 100.42,
      "change_pct": 0.0
     },
     {
      "horizon": 7,
-     "date": "2026-12-30",
-     "price": 88.45,
-     "low": 76.34,
-     "high": 98.14,
+     "date": "2026-12-31",
+     "price": 90.77,
+     "low": 78.34,
+     "high": 100.71,
      "change_pct": 0.0
     }
    ],
    "metrics": {
     "1": {
-     "model_mae": 2.46,
-     "naive_mae": 2.46,
-     "direction_accuracy": 44.5,
-     "always_up_accuracy": 55.5,
+     "model_mae": 2.412,
+     "naive_mae": 2.412,
+     "direction_accuracy": 44.0,
+     "always_up_accuracy": 56.0,
      "test_days": 182,
-     "test_start": "2026-04-01",
+     "test_start": "2026-04-02",
      "trust": 0.0
     },
     "2": {
-     "model_mae": 3.69,
-     "naive_mae": 3.69,
-     "direction_accuracy": 49.7,
-     "always_up_accuracy": 50.3,
+     "model_mae": 3.645,
+     "naive_mae": 3.645,
+     "direction_accuracy": 49.2,
+     "always_up_accuracy": 50.8,
+     "test_days": 181,
+     "test_start": "2026-04-02",
+     "trust": 0.0
+    },
+    "3": {
+     "model_mae": 4.596,
+     "naive_mae": 4.596,
+     "direction_accuracy": 50.3,
+     "always_up_accuracy": 49.7,
      "test_days": 181,
      "test_start": "2026-04-01",
      "trust": 0.0
     },
-    "3": {
-     "model_mae": 4.625,
-     "naive_mae": 4.625,
-     "direction_accuracy": 50.8,
-     "always_up_accuracy": 49.2,
+    "4": {
+     "model_mae": 5.4,
+     "naive_mae": 5.4,
+     "direction_accuracy": 49.7,
+     "always_up_accuracy": 50.3,
      "test_days": 181,
      "test_start": "2026-03-31",
      "trust": 0.0
     },
-    "4": {
-     "model_mae": 5.38,
-     "naive_mae": 5.38,
-     "direction_accuracy": 50.3,
-     "always_up_accuracy": 49.7,
+    "5": {
+     "model_mae": 6.13,
+     "naive_mae": 6.13,
+     "direction_accuracy": 51.9,
+     "always_up_accuracy": 48.1,
      "test_days": 181,
      "test_start": "2026-03-30",
      "trust": 0.0
     },
-    "5": {
-     "model_mae": 6.092,
-     "naive_mae": 6.092,
-     "direction_accuracy": 52.5,
-     "always_up_accuracy": 47.5,
+    "6": {
+     "model_mae": 6.829,
+     "naive_mae": 6.829,
+     "direction_accuracy": 51.9,
+     "always_up_accuracy": 48.1,
      "test_days": 181,
      "test_start": "2026-03-27",
      "trust": 0.0
     },
-    "6": {
-     "model_mae": 6.793,
-     "naive_mae": 6.793,
+    "7": {
+     "model_mae": 7.312,
+     "naive_mae": 7.312,
      "direction_accuracy": 51.9,
      "always_up_accuracy": 48.1,
      "test_days": 181,
      "test_start": "2026-03-26",
      "trust": 0.0
-    },
-    "7": {
-     "model_mae": 7.328,
-     "naive_mae": 7.328,
-     "direction_accuracy": 52.5,
-     "always_up_accuracy": 47.5,
-     "test_days": 181,
-     "test_start": "2026-03-25",
-     "trust": 0.0
     }
    },
    "backtest": [
-    {
-     "date": "2026-07-02",
-     "actual": 71.8,
-     "predicted": 71.57
-    },
     {
      "date": "2026-07-03",
      "actual": 71.99,
@@ -3494,8 +3489,13 @@
     },
     {
      "date": "2026-12-21",
-     "actual": 88.45,
+     "actual": 90.61,
      "predicted": 90.02
+    },
+    {
+     "date": "2026-12-22",
+     "actual": 90.77,
+     "predicted": 90.61
     }
    ],
    "features_used": [
